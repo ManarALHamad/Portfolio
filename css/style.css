@@ -1,0 +1,138 @@
+
+body {
+
+    background-color: #e4d0e3;
+    color: #333;
+    font-family: playfair display, serif;
+    margin: 0px;
+}
+
+
+
+header {
+
+    background-color: #ad79cb;
+    color: #42267b;
+    text-alignment: center;
+    padding: 1%;
+    
+}
+
+nav {
+
+    color:#333;
+    margin: 2px;;
+    font-weight: bold;
+    text-align: center;
+
+}
+
+section {
+
+    background-color: #fff;
+    padding: 20px;
+    margin: 20px;
+    border: 5px solid #d7afd2;
+
+}
+
+
+article {
+
+    background-color: white;
+    border: 2px solid #d8b6e6;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+
+}
+
+
+h1{
+    font-size: 36px;
+    margin-bottom: 10px;
+    font-family: playfair display, serif;
+    text-align: center;
+}
+
+h2{
+    color: rgb(104, 48, 117);
+    font-family: playfair display, serif;
+    text-align: center;
+}
+
+
+
+figure {
+    text-align: center;
+}
+
+img {
+    border: 4px solid #ad79cb;
+    border-radius: 10px;
+    width: 170px;
+}
+
+a {
+    color: #4c15b9;
+    text-decoration: none;
+}
+
+.subtitle{
+
+    font-family: playfair display, serif;
+    text-align: center;
+    font-weight: bold;
+    color: #42267b;
+}
+
+
+
+#about {
+    border: 5px solid #ad79cb;
+    background-color: whitesmoke;
+    color: #42267b;
+    font-family: playfair display, serif;
+    
+}
+
+#skills {
+
+    border: 5px solid #ad79cb;
+    color: #42267b;
+    font-family: playfair display, serif;
+    background-color: whitesmoke;
+    text-align: left;
+    
+
+
+}
+
+#projects {
+
+    border: 5px solid #ad79cb;
+    color: #42267b;
+    font-family: playfair display, serif;
+    background-color: whitesmoke;
+    
+}
+
+#contact {
+
+    border: 5px solid #ad79cb;
+    color: #42267b;
+    font-family: playfair display, serif;
+    background-color: whitesmoke;
+}
+
+
+
+
+footer{
+
+
+    background-color: #ad79cb;
+    color: #42267b;
+    text-align: center;
+}
+
